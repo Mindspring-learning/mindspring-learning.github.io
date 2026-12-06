@@ -234,6 +234,50 @@ font-style: italic;color: #4B2E83; }
   font-weight: 800;
   text-decoration: none;
 }
+    /* MindSpring Biology Hub Card */
+.biology-hub-card {
+  background: linear-gradient(135deg, #f4efff, #fff3fa);
+  border: 1px solid #e1d5fa;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 8px 28px #7357c812;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.biology-hub-card .hub-icon {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+.biology-hub-card h3 {
+  font-size: 1.35rem;
+  color: #4b2e83;
+  margin: 5px 0 8px;
+}
+
+.biology-hub-card p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.biology-hub-link {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 18px;
+  background: linear-gradient(135deg, #8b5cf6, #5b21b6);
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: 750;
+  text-align: center;
+  transition: transform .2s ease;
+}
+
+.biology-hub-link:hover {
+  transform: translateY(-3px);
+}
 
   </style>
 </head>
@@ -281,13 +325,22 @@ font-style: italic;color: #4B2E83; }
       <div class="section-title"><div><h2>Explore the study space</h2><p class="small">A starter layout — we'll add subjects gradually.</p></div></div>
       <div class="grid">
        
-<a href="#biology-chapters" class="card" style="text-decoration: none; color: inherit; display: block;">
-  <div class="card-icon">🧬</div>
-  <h3>Biology</h3>
-  <p>Concept summaries, key terms and diagrams to revise.</p>
-  <span class="pill">Class 11 · Available</span>
-</a>
+<a href="biology.html"
+   class="card"
+   style="text-decoration:none; color:inherit; display:block;">
 
+  <div class="card-icon">🧬</div>
+
+  <h3>Biology</h3>
+
+  <p>
+    Explore interactive lessons, detailed explanations,
+    NCERT-based resources and revision materials.
+  </p>
+
+  <span class="pill">Class 11 · Biology Hub</span>
+
+</a>
         
       <article class="card"><div class="card-icon">💻</div><h3>Computer Science</h3><p>Python basics, examples and common mistakes.</p><span class="pill">Class 11. Availabe</span></article>
       
@@ -308,7 +361,14 @@ font-style: italic;color: #4B2E83; }
     </section>
 
     <section>
-      <div class="section-title"><div><h2>💜Your Space💜</h2><p class="small">Choose the chapter to view its revision points.</p></div></div>
+      <div class="section-title">
+  <div>
+    <h2>💜 Your Learning Space 💜</h2>
+    <p class="small">
+      Explore our learning resources and help MindSpring grow.
+    </p>
+  </div>
+</div>
       <div class="study-layout">
        <div class="card">
   <span class="eyebrow">YOUR VOICE MATTERS 💜</span>
@@ -375,46 +435,35 @@ font-style: italic;color: #4B2E83; }
   </form>
 </div>
 
-<article class="card notes-box" id="biology-chapters">
-  <span class="eyebrow">YOUR LEARNING SPACE</span>
-  <h3>Explore Chapters 🧬</h3>
-  <p class="small">
-    Build your understanding, one concept at a time.
-    Choose a chapter below to start learning.
+<article class="biology-hub-card" id="biology-chapters">
+
+  <span class="eyebrow">MINDSRING BIOLOGY HUB</span>
+
+  <div class="hub-icon">🧬</div>
+
+  <h3>Explore the Science of Life.</h3>
+
+  <p>
+    Your complete Class 11 Biology learning destination.
+    Understand concepts beyond memorisation with
+    detailed explanations, interactive visualisations,
+    revision resources and practice questions.
   </p>
 
-  <div class="chapter-list">
-  <a class="chapter-btn"
-     href="Biomolecule.html"
-     style="text-decoration:none; display:block; margin-top:12px;">
-    🧬 Biomolecules — Class 11 Biology →
+  <div style="margin-top:18px;">
+    <span class="pill">NCERT-Based Learning</span>
+    <span class="pill">Interactive Resources</span>
+    <span class="pill">NEET Practice</span>
+  </div>
+
+  <a href="biology.html" class="biology-hub-link">
+    Explore Biology Hub →
   </a>
 
-  <a class="chapter-btn"
-     href="cell.html"
-     style="text-decoration:none; display:block;">
-    🔬 Cell: The Unit of Life — Class 11 Biology →
-  </a>
-     <a class="chapter-btn"
-     href="cell cycle.11.html"
-     style="text-decoration:none; display:block;">
-    Cell Cycle and Cell Division🧬 — Class 11 Biology →
-  </a>
-    <a class="chapter-btn"
-     href="photosynthesis-in-higher-plants.html"
-     style="text-decoration:none; display:block;">
-    Photosynthesis in Higher Plants🧬 — Class 11 Biology →
-  </a>
-    <a class="chapter-btn"
-     href="excretory-system.html"
-     style="text-decoration:none; display:block;">
-    Excretory Proucts & their Elimination🔬🧬 — Class 11 Biology →
-  </a>
-
-</div>
-  <p class="small" style="margin-top:14px;">
-    More chapters coming soon to MindSpring! 💜
+  <p class="small" style="margin-top:12px;">
+    Understand. Visualise. Revise. Grow. 💜
   </p>
+
 </article>
       </div>
       
