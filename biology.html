@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Class 11 Biology with clear explanations, visual learning, revision resources and practice from MindSpring.">
+  <meta name="theme-color" content="#21183f">
+  <title>Class 11 Biology | MindSpring</title>
+  <style>
+    :root{
+      --ink:#241d3b;--muted:#756d8d;--purple:#7654c8;--purple-dark:#4c328f;
+      --lavender:#eee8ff;--lavender-2:#f7f4ff;--pink:#f9eaf4;--paper:#fcfbff;
+      --line:#e9e3f4;--white:#fff;--green:#277657;--shadow:0 16px 44px rgba(53,35,94,.09);
+      --radius:22px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    button,input{font:inherit}
+    .wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(252,251,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(233,227,244,.8)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-family:Georgia,serif;font-size:1.35rem;font-weight:700;color:#4b3287}
+    .brand img{width:43px;height:43px;object-fit:contain}
+    .navlinks{display:flex;align-items:center;gap:25px;color:var(--muted);font-size:.92rem;font-weight:650}
+    .navlinks a:hover{color:var(--purple)}
+    .nav-cta{background:var(--purple);color:#fff;padding:10px 16px;border-radius:999px}
+    .hero{padding:68px 0 54px;background:radial-gradient(ellipse at 82% 22%,#e9ddff 0,transparent 35%),linear-gradient(135deg,#f4efff 0%,#fff8fc 100%);overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:46px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--purple-dark);background:#fff;border:1px solid #e4dafb;padding:7px 12px;border-radius:999px;font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+    h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.03;letter-spacing:-.055em;margin:20px 0 18px;max-width:680px}
+    h1 span{color:var(--purple)}
+    .hero-copy{font-size:1.08rem;color:var(--muted);max-width:580px;margin:0 0 26px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:13px;font-weight:750;border:1px solid transparent;transition:.2s}
+    .btn-primary{background:var(--purple);color:#fff;box-shadow:0 9px 22px #7654c833}
+    .btn-primary:hover{background:var(--purple-dark);transform:translateY(-2px)}
+    .btn-secondary{background:#fff;border-color:var(--line);color:var(--ink)}
+    .btn-secondary:hover{border-color:#c9b8f2}
+    .hero-visual{position:relative;min-height:355px;display:grid;place-items:center}
+    .orbit{width:min(100%,390px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 45% 42%,#fff 0 12%,#e9ddff 13% 34%,#d6c5ff 35% 48%,#b9a0f0 49% 51%,transparent 52%),radial-gradient(circle at 50% 50%,#f8efff,#e9ddff 65%,transparent 66%);display:grid;place-items:center;position:relative;filter:drop-shadow(0 22px 30px rgba(93,63,151,.16))}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(118,84,200,.35);border-radius:50%;inset:9% -7%;transform:rotate(-27deg)}
+    .orbit:after{inset:18% -12%;transform:rotate(34deg)}
+    .cell-core{width:45%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 38% 35%,#fff 0 5%,#d8c4ff 6% 22%,#9874dc 23% 55%,#6442ac 56%);box-shadow:inset -16px -18px 30px #4b2c8c55,0 0 45px #a98be8aa;position:relative}
+    .cell-core:before,.cell-core:after{content:"";position:absolute;border-radius:50%;background:#f4d6ef}
+    .cell-core:before{width:20%;height:20%;top:25%;left:26%}
+    .cell-core:after{width:10%;height:10%;right:18%;bottom:25%;background:#b9f0e0}
+    .float-tag{position:absolute;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 13px;box-shadow:var(--shadow);font-size:.82rem;font-weight:750}
+    .tag-one{top:12%;left:0}.tag-two{right:-2%;top:25%}.tag-three{bottom:12%;left:8%}
+    .stats{display:flex;flex-wrap:wrap;gap:26px;margin-top:32px}
+    .stat strong{display:block;font-size:1.2rem;color:var(--purple-dark)}
+    .stat span{font-size:.8rem;color:var(--muted)}
+    .section{padding:64px 0}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:24px}
+    .kicker{color:var(--purple);font-size:.75rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}
+    h2{font-size:clamp(1.8rem,3.5vw,2.55rem);letter-spacing:-.04em;line-height:1.15;margin:8px 0}
+    .section-intro{color:var(--muted);max-width:620px;margin:0}
+    .search-row{display:flex;gap:12px;align-items:center;margin:26px 0 20px}
+    .search-wrap{position:relative;flex:1}
+    .search-wrap svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:#8b80a5}
+    .search{width:100%;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 16px 14px 45px;outline:none;color:var(--ink)}
+    .search:focus{border-color:#a58be5;box-shadow:0 0 0 4px #7654c818}
+    .filter{border:1px solid var(--line);background:#fff;color:var(--ink);padding:13px 15px;border-radius:14px;cursor:pointer}
+    .unit-list{display:grid;gap:22px}
+    .unit{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 8px 28px rgba(53,35,94,.035)}
+    .unit-top{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+    .unit-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:var(--lavender);font-size:1.45rem}
+    .unit h3{font-size:1.18rem;margin:0}
+    .unit-sub{font-size:.86rem;color:var(--muted);margin:3px 0 0}
+    .chapter-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .chapter{display:flex;flex-direction:column;min-height:150px;padding:17px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#fff,#fdfbff);transition:.2s}
+    .chapter.available:hover{transform:translateY(-3px);border-color:#c8b7ef;box-shadow:0 12px 25px #7654c812}
+    .chapter-title{font-weight:780;line-height:1.35}
+    .chapter-desc{font-size:.83rem;color:var(--muted);margin-top:7px}
+    .chapter-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:14px}
+    .status{font-size:.7rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--green);background:#eaf7f0;padding:5px 8px;border-radius:999px}
+    .status.soon{color:#786b91;background:#f2eff7}
+    .arrow{color:var(--purple);font-weight:900}
+    .empty{display:none;text-align:center;color:var(--muted);padding:30px;border:1px dashed var(--line);border-radius:16px}
+    .tools{background:linear-gradient(135deg,#24183f,#3e2a6e);color:#fff;border-radius:28px;padding:34px;display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+    .tools p{color:#d7cdec;margin:8px 0 0}
+    .tool-pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+    .tool-pills span{border:1px solid #ffffff30;background:#ffffff12;padding:10px 13px;border-radius:999px;font-size:.84rem}
+    .note{font-size:.82rem;color:var(--muted);margin-top:18px}
+    footer{padding:28px 0 38px;border-top:1px solid var(--line);color:var(--muted);font-size:.86rem}
+    .footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .footer-brand{font-family:Georgia,serif;font-weight:700;color:#4b3287}
+    @media(max-width:820px){.hero-grid{grid-template-columns:1fr;gap:20px}.hero-visual{min-height:300px}.orbit{width:300px}.tools{grid-template-columns:1fr}.tool-pills{justify-content:flex-start}.chapter-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.wrap{width:min(100% - 28px,1160px)}.nav{min-height:66px}.navlinks{gap:12px;font-size:.82rem}.navlinks a:not(.nav-cta){display:none}.brand{font-size:1.18rem}.brand img{width:38px;height:38px}.hero{padding:48px 0 38px}.hero-visual{min-height:250px}.orbit{width:245px}.float-tag{font-size:.72rem;padding:8px 10px}.tag-two{right:-1%}.stats{gap:18px}.section{padding:48px 0}.section-head{display:block}.search-row{align-items:stretch;flex-direction:column}.chapter-grid{grid-template-columns:1fr}.unit{padding:18px}.tools{padding:25px}.chapter{min-height:130px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="MindSpring home">
+        <img src="mindspring-logo-transparent.png" alt="">
+        <span>MindSpring</span>
+      </a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#chapters">Chapters</a>
+        <a href="#learning-tools">Learning tools</a>
+        <a class="nav-cta" href="#chapters">Explore Biology <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">✦ Class 11 · Biology</span>
+          <h1>Explore the <span>Science of Life.</span></h1>
+          <p class="hero-copy">Go beyond memorising. Understand living systems through clear explanations, visual learning and focused revision — one concept at a time.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#chapters">Explore chapters <span aria-hidden="true">→</span></a>
+            <a class="btn btn-secondary" href="#learning-tools">Discover learning tools</a>
+          </div>
+          <div class="stats" aria-label="Learning features">
+            <div class="stat"><strong>NCERT-first</strong><span>Concept-focused learning</span></div>
+            <div class="stat"><strong>Visual</strong><span>Learn by exploring</span></div>
+            <div class="stat"><strong>Free</strong><span>Open learning resources</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Illustration of a glowing biological cell">
+          <div class="orbit"><div class="cell-core"></div></div>
+          <div class="float-tag tag-one">🧬 Molecular life</div>
+          <div class="float-tag tag-two">🔬 Explore concepts</div>
+          <div class="float-tag tag-three">🌱 From cells to systems</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="chapters">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker">Your learning library</div>
+            <h2>Find your next chapter.</h2>
+            <p class="section-intro">Browse the Class 11 Biology units. Open available resources or explore the chapters that are coming to MindSpring.</p>
+          </div>
+        </div>
+
+        <div class="search-row">
+          <label class="search-wrap">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+            <input class="search" id="chapterSearch" type="search" placeholder="Search a chapter..." aria-label="Search Biology chapters">
+          </label>
+          <select class="filter" id="statusFilter" aria-label="Filter chapters">
+            <option value="all">All chapters</option>
+            <option value="available">Available now</option>
+            <option value="soon">Coming soon</option>
+          </select>
+        </div>
+
+        <div class="unit-list" id="unitList">
+          <section class="unit" aria-labelledby="unit-diversity">
+            <div class="unit-top"><div class="unit-icon">🌿</div><div><h3 id="unit-diversity">Diversity in the Living World</h3><p class="unit-sub">Discover how life is classified and organised</p></div></div>
+            <div class="chapter-grid">
+              <a class="chapter soon-card" data-status="soon" data-search="the living world taxonomy biodiversity" href="#learning-tools"><span class="chapter-title">The Living World</span><span class="chapter-desc">Explore characteristics of life and taxonomy.</span><span class="chapter-foot"><span class="status soon">Coming soon</span><span class="arrow">↗</span></span></a>
+              <a class="chapter soon-card" data-status="soon" data-search="biological classification five kingdom" href="#learning-tools"><span class="chapter-title">Biological Classification</span><span class="chapter-desc">Understand the systems used to classify organisms.</span><span class="chapter-foot"><span class="status soon">Coming soon</span><span class="arrow">↗</span></span></a>
+              <a class="chapter soon-card" data-status="soon" data-search="plant kingdom algae bryophytes pteridophytes" href="#learning-tools"><span class="chapter-title">Plant Kingdom</span><span class="chapter-desc">Explore the diversity of the plant world.</span><span class="chapter-foot"><span class="status soon">Coming soon</span><span class="arrow">↗</span></span></a>
+              <a class="chapter soon-card" data-status="soon" data-search="animal kingdom classification" href="#learning-tools"><span class="chapter-title">Animal Kingdom</span><span class="chapter-desc">Compare major groups of animals.</span><span class="chapter-foot"><span class="status soon">Coming soon</span><span class="arrow">↗</span></span></a>
+            </div>
+          </section>
+
+          <section class="unit" aria-labelledby="unit-structure">
+            <div class="unit-top"><div class="unit-icon">🌸</div><div><h3 id="unit-structure">Structural Organisation</h3><p class="unit-sub">Study the structure of plants and animals</p></div></div>
+            <div class="chapter-grid">
+              <a class="chapter soon-card" data-status="soon" data-search="morphology flowering plants root stem leaf flower" href="#learning-tools"><span class="chapter-title">Morphology of Flowering Plants</span><span class="chapter-desc">Learn the external structure of flowering plants.</span><span class="chapter-foot"><span class="status soon">Coming soon</span><span class="arrow">↗</span></span></a>
+              <a class="chapter soon-card" data-status="soon" data-search="anatomy flowering plants tissues" href="#learning-tools"><span class="chapter-title">Anatomy of Flowering Plants</span><span class="chapter-desc">Explore plant tissues and internal organisation.</span><span class="chapter-foot"><span class="status soon">Coming soon</span><span class="arrow">↗</span></span></a>
+              <a class="chapter soon-card" data-status="soon" data-search="structural organisation animals tissues" href="#learning-tools"><span class="chapter-title">Structural Organisation in Animals</span><span class="chapter-desc">Understand animal tissues and body organisation.</span><span class="chapter-foot"><span class="status soon">Coming soon</span><span class="arrow">↗</span></span></a>
+            </div>
+          </section>
+
+          <section class="unit" aria-labelledby="unit-cell">
+            <div class="unit-top"><div class="unit-icon">🧫</div><div><h3 id="unit-cell">Cell: Structure and Function</h3><p class="unit-sub">Explore the fundamental unit of life</p></div></div>
+            <div class="chapter-grid">
+              <a class="chapter available" data-status="available" data-search="cell the unit of life cell structure organelles" href="cell.html"><span class="chapter-title">Cell: The Unit of Life</span><span class="chapter-desc">Explore cell structure and its organelles.</span><span class="chapter-foot"><span class="status">Available now</span><span class="arrow">↗</span></span></a>
+              <a class="chapter available" data-status="available" data-search="biomolecules proteins carbohydrates lipids enzymes" href="Biomolecule.html"><span class="chapter-title">Biomolecules</span><span class="chapter-desc">Understand the molecules that make life possible.</span><span class="chapter-foot"><span class="status">Available now</span><span class="arrow">↗</span></span></a>
+              <a class="chapter available" data-status="available" data-search="cell cycle cell division mitosis meiosis" href="cell%20cycle.11.html"><span class="chapter-title">Cell Cycle and Cell Division</span><span class="chapter-desc">Follow the stages of cell growth and division.</span><span class="chapter-foot"><span class="status">Available now</span><span class="arrow">↗</span></span></a>
+              <a class="chapter available" data-status="available" data-search="protein 3d structure molecular visualisation" href="protein3d.html"><span class="chapter-title">3D Protein Explorer</span><span class="chapter-desc">Explore a protein structure in three dimensions.</span><span class="chapter-foot"><span class="status">Interactive tool</span><span class="arrow">↗</span></span></a>
+            </div>
+          </section>
+
+          <section class="unit" aria-labelledby="unit-plant">
+            <div class="unit-top"><div class="unit-icon">☀️</div><div><h3 id="unit-plant">Plant Physiology</h3><p class="unit-sub">Discover how plants obtain and use energy</p></div></div>
+            <div class="chapter-grid">
+              <a class="chapter available" data-status="available" data-search="photosynthesis higher plants light reaction calvin cycle" href="photosynthesis-in-higher-plants.html"><span class="chapter-title">Photosynthesis in Higher Plants</span><span class="chapter-desc">Explore how plants convert light energy into chemical energy.</span><span class="chapter-foot"><span class="status">Available now</span><span class="arrow">↗</span></span></a>
+              <a class="chapter soon-card" data-status="soon" data-search="respiration in plants glycolysis krebs cycle" href="#learning-tools"><span class="chapter-title">Respiration in Plants</span><span class="chapter-desc">Trace the pathways involved in cellular respiration.</span><span class="chapter-foot"><span class="status soon">Coming soon</span><span class="arrow">↗</span></span></a>
+              <a class="chapter soon-card" data-status="soon" data-search="plant growth development hormones" href="#learning-tools"><span class="chapter-title">Plant Growth and Development</span><span class="chapter-desc">Learn about growth patterns and plant hormones.</span><span class="chapter-foot"><span class="status soon">Coming soon</span><span class="arrow">↗</span></span></a>
+            </div>
+          </section>
+
+          <section class="unit" aria-labelledby="unit-human">
+            <div class="unit-top"><div class="unit-icon">🫁</div><div><h3 id="unit-human">Human Physiology</h3><p class="unit-sub">Understand the systems that keep the body working</p></div></div>
+            <div class="chapter-grid">
+              <a class="chapter soon-card" data-status="soon" data-search="breathing exchange gases respiratory system" href="#learning-tools"><span class="chapter-title">Breathing and Exchange of Gases</span><span class="chapter-desc">Explore ventilation and gas exchange.</span><span class="chapter-foot"><span class="status soon">Coming soon</span><span class="arrow">↗</span></span></a>
+              <a class="chapter soon-card" data-status="soon" data-search="body fluids circulation blood heart" href="#learning-tools"><span class="chapter-title">Body Fluids and Circulation</span><span class="chapter-desc">Follow blood, lymph and circulation.</span><span class="chapter-foot"><span class="status soon">Coming soon</span><span class="arrow">↗</span></span></a>
+              <a class="chapter available" data-status="available" data-search="excretory products elimination kidney nephron" href="excretory-system.html"><span class="chapter-title">Excretory Products and their Elimination</span><span class="chapter-desc">Explore the human excretory system and nephron.</span><span class="chapter-foot"><span class="status">Available now</span><span class="arrow">↗</span></span></a>
+              <a class="chapter soon-card" data-status="soon" data-search="locomotion movement muscles skeleton" href="#learning-tools"><span class="chapter-title">Locomotion and Movement</span><span class="chapter-desc">Understand muscles, bones and movement.</span><span class="chapter-foot"><span class="status soon">Coming soon</span><span class="arrow">↗</span></span></a>
+              <a class="chapter soon-card" data-status="soon" data-search="neural control coordination nervous system" href="#learning-tools"><span class="chapter-title">Neural Control and Coordination</span><span class="chapter-desc">Discover how the nervous system coordinates the body.</span><span class="chapter-foot"><span class="status soon">Coming soon</span><span class="arrow">↗</span></span></a>
+              <a class="chapter soon-card" data-status="soon" data-search="chemical coordination integration hormones endocrine" href="#learning-tools"><span class="chapter-title">Chemical Coordination and Integration</span><span class="chapter-desc">Learn how hormones regulate body functions.</span><span class="chapter-foot"><span class="status soon">Coming soon</span><span class="arrow">↗</span></span></a>
+            </div>
+          </section>
+        </div>
+        <p class="empty" id="emptyState">No matching chapters found. Try a different search.</p>
+        <p class="note">Chapter availability is updated as MindSpring resources are developed. Always check the current CBSE syllabus and your prescribed NCERT edition for the applicable academic year.</p>
+      </div>
+    </section>
+
+    <section class="section" id="learning-tools" style="padding-top:0">
+      <div class="wrap">
+        <div class="tools">
+          <div>
+            <div class="kicker" style="color:#cbb8ff">Learn actively</div>
+            <h2 style="color:#fff">Understand it. Visualise it. Remember it.</h2>
+            <p>MindSpring is growing beyond notes — with interactive models, revision-friendly resources and practice designed to make Biology easier to explore.</p>
+          </div>
+          <div class="tool-pills" aria-label="Learning features">
+            <span>🧠 Concept explanations</span><span>🔬 3D visualisations</span><span>📝 Quick revision</span><span>🎯 Practice questions</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div><div class="footer-brand">MindSpring</div><div>Understand. Revise. Grow.</div></div>
+      <div>Class 11 Biology · Built for curious minds</div>
+      <a href="index.html">← Back to MindSpring home</a>
+    </div>
+  </footer>
+
+  <script>
+    const searchInput = document.getElementById('chapterSearch');
+    const statusFilter = document.getElementById('statusFilter');
+    const cards = [...document.querySelectorAll('.chapter')];
+    const units = [...document.querySelectorAll('.unit')];
+    const emptyState = document.getElementById('emptyState');
+
+    function filterChapters() {
+      const query = searchInput.value.trim().toLowerCase();
+      const status = statusFilter.value;
+      let visibleCards = 0;
+
+      cards.forEach(card => {
+        const searchable = (card.dataset.search + ' ' + card.innerText).toLowerCase();
+        const matchesText = searchable.includes(query);
+        const matchesStatus = status === 'all' || card.dataset.status === status;
+        const show = matchesText && matchesStatus;
+        card.hidden = !show;
+        if (show) visibleCards++;
+      });
+
+      units.forEach(unit => {
+        unit.hidden = ![...unit.querySelectorAll('.chapter')].some(card => !card.hidden);
+      });
+      emptyState.style.display = visibleCards ? 'none' : 'block';
+    }
+
+    searchInput.addEventListener('input', filterChapters);
+    statusFilter.addEventListener('change', filterChapters);
+  </script>
+</body>
+</html>
